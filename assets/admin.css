@@ -1,0 +1,40 @@
+/* Advance Sales Report – admin styles */
+.wcscr-wrap { --wcscr-green: #2e7d32; --wcscr-soft: #e8f5e9; }
+.wcscr-title span { font-weight: 400; color: #646970; font-size: 0.7em; margin-left: 6px; }
+.wcscr-tabs { margin-bottom: 16px; }
+.wcscr-filters { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 16px 18px 12px; margin-bottom: 16px; }
+.wcscr-filters.is-loading { opacity: .6; pointer-events: none; }
+.wcscr-row { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; margin-bottom: 12px; }
+.wcscr-field { display: flex; flex-direction: column; gap: 4px; min-width: 150px; }
+.wcscr-field > span { font-size: 12px; font-weight: 600; color: #50575e; }
+.wcscr-field em { font-weight: 400; color: #b32d2e; font-style: normal; }
+.wcscr-field.wcscr-wide { min-width: 320px; flex: 1 1 320px; }
+.wcscr-field.wcscr-narrow { min-width: 90px; width: 90px; }
+.wcscr-field select, .wcscr-field input { min-height: 32px; }
+.wcscr-field .select2-container { min-width: 100% !important; }
+.wcscr-check { padding-bottom: 6px; }
+.wcscr-actions { display: flex; gap: 8px; align-items: center; border-top: 1px solid #f0f0f1; padding-top: 12px; }
+.wcscr-actions .dashicons { font-size: 16px; width: 16px; height: 16px; vertical-align: text-top; }
+.wcscr-actions .button-primary { background: var(--wcscr-green); border-color: var(--wcscr-green); }
+.wcscr-period { color: #50575e; margin: 0 0 12px; }
+.wcscr-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.wcscr-card { background: #fff; border: 1px solid #dcdcde; border-left: 4px solid var(--wcscr-green); border-radius: 6px; padding: 12px 14px; }
+.wcscr-card span { display: block; font-size: 12px; color: #646970; text-transform: uppercase; letter-spacing: .03em; }
+.wcscr-card strong { display: block; font-size: 20px; margin-top: 4px; color: #1d2327; }
+.wcscr-table-wrap { overflow-x: auto; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; }
+.wcscr-table { border: 0; }
+.wcscr-table th { white-space: nowrap; background: var(--wcscr-soft); font-weight: 600; position: sticky; top: 0; }
+.wcscr-table td { vertical-align: top; }
+.wcscr-table .type-money, .wcscr-table .type-number, .wcscr-table .type-int { text-align: right; white-space: nowrap; }
+.wcscr-table .type-date { white-space: nowrap; }
+.wcscr-table .col-address, .wcscr-table .col-shipping, .wcscr-table .col-product { min-width: 200px; }
+.wcscr-table .col-numbers { min-width: 160px; font-size: 12px; color: #50575e; }
+.wcscr-table .na { color: #a7aaad; }
+.wcscr-pager { margin: 12px 0; display: flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+.wcscr-pager .dots { padding: 0 4px; }
+.wcscr-count { color: #646970; }
+.wcscr-empty { background: #fff; border: 1px dashed #c3c4c7; border-radius: 6px; padding: 28px; text-align: center; color: #50575e; }
+.wcscr-inline { display: inline-block; margin: 0 14px 6px 0; }
+.wcscr-about, .wcscr-settings { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 8px 20px 16px; }
+.wcscr-credits { background: var(--wcscr-soft); border-radius: 6px; padding: 4px 16px 12px; margin-top: 16px; }
+.wcscr-footer { margin-top: 24px; color: #646970; font-size: 12px; }
